@@ -1,3 +1,4 @@
+import FeatureSection from "./components/FeatureSection";
 import HeroSection from "./components/HeroSection";
 import OrderSection from "./components/OrderSection";
 
@@ -6,6 +7,7 @@ function App() {
     <div className="relative w-screen h-screen">
       <HeroSection />
       <OrderSection />
+      <FeatureSection />
     </div>
   );
 }
