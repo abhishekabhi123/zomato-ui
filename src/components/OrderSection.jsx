@@ -14,13 +14,15 @@ import {
 
 const OrderSection = () => {
   return (
-    <div className="h-148 relative ">
+    <div className="h-148 relative overflow-hidden">
       <div className="absolute left-0  -top-44 h-auto w-[70%] translate-x-[-70%]">
         <img src={LEFT_SIDE_LINE} alt="left line" className="h-auto w-full" />
       </div>
-      <div className="absolute right-0  top-[-55%] h-auto w-[70%] translate-x-[65%]">
-        <img src={RIGHT_SIDE_LINE} alt="left line" className="h-auto w-full" />
+
+      <div className="absolute right-0  top-[-55%] h-auto w-[70%] translate-x-[65%] ">
+        <img src={RIGHT_SIDE_LINE} alt="right line" className="h-auto w-full" />
       </div>
+
       <img
         src={BURGER_IMG_URL}
         alt="burger image "

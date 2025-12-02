@@ -5,7 +5,7 @@ import arrowIcon from "../assets/double-arrow.svg";
 
 const HeroSection = () => {
   return (
-    <div className="w-screen h-screen relative">
+    <div className=" h-screen relative">
       <video
         src={VIDEO_URL}
         autoPlay
